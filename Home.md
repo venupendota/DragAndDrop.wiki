@@ -1,8 +1,8 @@
 Welcome to the DragAndDrop wiki!
 drag your image cell and drop it in your destination or you can simply throw it to destination.
 
-![alt screenshot1](file:///Users/ratheesh/Desktop/Simulator%20Screen%20Shot%20-%20iPhone%208%20Plus%20-%202018-07-19%20at%2018.32.34.png)
-![alt screenshot2](file:///Users/ratheesh/Desktop/Simulator%20Screen%20Shot%20-%20iPhone%208%20Plus%20-%202018-07-19%20at%2018.32.54.png)
+![ ](file:///Users/ratheesh/Desktop/Simulator%20Screen%20Shot%20-%20iPhone%208%20Plus%20-%202018-07-19%20at%2018.32.34.png)
+![ ](file:///Users/ratheesh/Desktop/Simulator%20Screen%20Shot%20-%20iPhone%208%20Plus%20-%202018-07-19%20at%2018.32.54.png)
 
 Installation.....
 
