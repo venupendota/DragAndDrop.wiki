@@ -1,9 +1,6 @@
 Welcome to the DragAndDrop wiki!
 drag your image cell and drop it in your destination or you can simply throw it to destination.
 
-![ ](https://www.google.com/images/branding/googlelogo/1x/googlelogo_color_272x92dp.png)
-![ ](file:///Users/ratheesh/Desktop/Simulator%20Screen%20Shot%20-%20iPhone%208%20Plus%20-%202018-07-19%20at%2018.32.54.png)
-
 Installation.....
 
 drag and drop the source files to your project from this example project...
